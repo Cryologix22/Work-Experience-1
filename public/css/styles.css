@@ -269,6 +269,7 @@ img {
 .hero-media {
   width: 600px;
   flex-shrink: 0;
+  max-width: 100%;
 }
 
 .hero-image {
@@ -755,6 +756,38 @@ img {
   padding-top: 24px;
 }
 
+/* Media Queries */
+
+@media (max-width: 980px) {
+  .site-header--home .container {
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 16px;
+  }
+
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px 0;
+  }
+
+  .site-header--home .nav-links li:last-child {
+    flex-basis: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .site-header--home .nav-links .btn {
+    margin-left: 0;
+  }
+
+  .hero-inner {
+    flex-direction: column-reverse;
+    gap: 24px;
+  }
+}
+
 @media (max-width: 768px) {
   h1 {
     font-size: 40px;
@@ -789,6 +822,10 @@ img {
 
   .footer-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .playbook-grid {
+    grid-template-columns: 1fr;
   }
 }
 
