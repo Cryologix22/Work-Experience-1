@@ -1,6 +1,10 @@
 const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
 
+// Record form initialization time
+const formLoadedAt = Date.now();
+document.querySelector('input[name="timestamp"]').value = formLoadedAt;
+
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
 
