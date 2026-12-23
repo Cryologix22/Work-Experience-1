@@ -722,6 +722,10 @@ img {
   margin: 0;
 }
 
+input[name="companyWebsite"] {
+  display: none;
+}
+
 /* Footer */
 
 .site-footer {
